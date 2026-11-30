@@ -40,8 +40,8 @@ const projects: Project[] = [
     offset: "01",
   },
   {
-    title: "Pilates Mat",
-    discipline: "Pilates · Estudio",
+    title: "The Fit Pulse Studio",
+    discipline: "Fitness · Estudio",
     service: "Contenido para redes",
     video: "https://res.cloudinary.com/jfum298a/video/upload/q_auto,w_720/v1794329750/the-heat-landing/pilates-mat.mp4",
     preview: "https://res.cloudinary.com/jfum298a/video/upload/du_8,q_auto,so_15,w_480/v1794329750/the-heat-landing/pilates-mat.mp4",
