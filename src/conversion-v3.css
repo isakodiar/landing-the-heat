@@ -24,7 +24,7 @@
   height: 100%;
   max-width: none;
   object-fit: cover;
-  object-position: 65% 35%;
+  object-position: 65% 52%;
   filter: saturate(.9) contrast(1.08);
 }
 .hero-v3 .hero-film-overlay {
@@ -99,9 +99,26 @@
 }
 @media (max-width: 780px) {
   .hero-v3 { min-height: 100svh; height:auto; }
-  .hero-v3 .hero-background-photo { object-position: 66% top; }
+  /* Mobile art direction: reserve a photographic area to show outfit and location. */
+  .hero-v3 .hero-photo-stage {
+    top: 0;
+    bottom: auto;
+    height: clamp(620px, 88svh, 790px);
+    overflow: hidden;
+  }
+  .hero-v3 .hero-background-photo {
+    object-position: 62% 20%;
+    filter: saturate(.98) contrast(1.035);
+  }
+  .hero-v3 .hero-photo-stage::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg,rgba(13,17,23,.28) 0%,rgba(13,17,23,.14) 44%,rgba(13,17,23,.12) 64%,#171a1f 100%);
+    pointer-events: none;
+  }
   .hero-v3 .hero-film-overlay {
-    background: linear-gradient(180deg,rgba(12,16,22,.67),rgba(12,16,22,.5) 26%,rgba(12,16,22,.79) 68%,rgba(12,16,22,.96));
+    background: linear-gradient(90deg,rgba(13,17,23,.62),rgba(13,17,23,.22) 64%,rgba(13,17,23,.05));
   }
   .hero-v3 .hero-topline { padding-top: 90px; }
   .hero-v3 .hero-content {
@@ -114,11 +131,17 @@
   .hero-v3 .hero-copy { max-width:none; }
   .hero-v3 .hero-copy h1 { font-size: clamp(60px,11.8vw,88px); max-width: 700px; }
   .hero-v3 .hero-description { margin-top:15px; }
-  .hero-v3 .hero-lead-form { align-self:stretch; max-width:600px; }
+  .hero-v3 .hero-lead-form {
+    align-self: stretch;
+    max-width: 600px;
+    margin-top: clamp(112px, 17svh, 178px);
+  }
   .hero-v3 .hero-bottomline { padding-bottom:16px; }
 }
 @media (max-width: 560px) {
-  .hero-v3 .hero-background-photo { object-position: 63% center; }
+  .hero-v3 .hero-photo-stage { height: clamp(620px, 89svh, 750px); }
+  .hero-v3 .hero-background-photo { object-position: 62% 16%; }
+  .hero-v3 .hero-lead-form { margin-top: clamp(138px, 20svh, 195px); }
   .hero-v3 .hero-content { gap: 25px; padding: 58px 0 30px; }
   .hero-v3 .hero-copy h1 { font-size: clamp(55px,13vw,74px); }
   .hero-v3 .hero-description { font-size:14px; }
