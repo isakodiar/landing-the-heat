@@ -448,7 +448,6 @@ function App() {
                 <option value="Gestión de redes sociales">Gestión de redes sociales</option>
                 <option value="Producción audiovisual">Producción audiovisual</option>
                 <option value="Merch">Merch</option>
-                <option value="Diseño integral interdisciplinario">Diseño integral interdisciplinario</option>
                 <option value="Solución integral">Una solución integral</option>
                 <option value="Aún no lo tengo claro">Necesito orientación</option>
               </select>
